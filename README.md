@@ -16,6 +16,21 @@ I build responsive websites and digital products, with a focus on practical inte
 
 Project descriptions summarize my portfolio experience. Source code samples and technical demonstrations will be added as they become available.
 
+## Interactive development demonstrations
+
+These six AI-assisted practice projects are available for technical review. Each includes source code, setup instructions, a repeatable test suite and a manual verification checklist. They are separate from my previously listed product experience and are not client engagements.
+
+| Repository | What to explore |
+| --- | --- |
+| [Developer portfolio](https://github.com/PrestonBrindle/developer-portfolio) | Responsive portfolio, project filtering, persistent theme preference |
+| [Responsive web components](https://github.com/PrestonBrindle/responsive-web-components) | Design tokens, density controls, container queries, keyboard-operated tabs |
+| [Card Ledger](https://github.com/PrestonBrindle/collectibles-dashboard) | Collection inventory, CRUD, search, sorting, value summaries and CSV export |
+| [Editorial Pattern Studio](https://github.com/PrestonBrindle/wordpress-development) | Live content preview and Gutenberg block markup generation |
+| [JavaScript Workbench](https://github.com/PrestonBrindle/javascript-projects) | Persistent task queue, text analysis and deadline-based timer |
+| [Accessible Interface Lab](https://github.com/PrestonBrindle/web-accessibility) | Semantic forms, validation messages, keyboard navigation and native dialog |
+
+The projects are dependency-free browser demos. Automated checks cover selected source structure, logic and mocked interactions; real-browser, assistive-technology and WordPress integration validation remain pending. 
+
 ## Technical focus
 
 - **Web development:** HTML, CSS, responsive layouts, WordPress, Elementor, Gutenberg.
