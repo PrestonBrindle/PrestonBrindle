@@ -24,7 +24,7 @@ These six AI-assisted practice projects are available for technical review. Each
 | --- | --- |
 | [Developer portfolio](https://github.com/PrestonBrindle/developer-portfolio) | Responsive portfolio, project filtering, persistent theme preference |
 | [Responsive web components](https://github.com/PrestonBrindle/responsive-web-components) | Design tokens, density controls, container queries, keyboard-operated tabs |
-| [Card Ledger](https://github.com/PrestonBrindle/collectibles-dashboard) | Collection inventory, CRUD, search, sorting, value summaries and CSV export |
+| [Project Pipeline](https://github.com/PrestonBrindle/collectibles-dashboard) | Business project management, budget estimates, workload analytics, filtering and CSV export |
 | [Editorial Pattern Studio](https://github.com/PrestonBrindle/wordpress-development) | Live content preview and Gutenberg block markup generation |
 | [JavaScript Workbench](https://github.com/PrestonBrindle/javascript-projects) | Persistent task queue, text analysis and deadline-based timer |
 | [Accessible Interface Lab](https://github.com/PrestonBrindle/web-accessibility) | Semantic forms, validation messages, keyboard navigation and native dialog |
