@@ -24,12 +24,14 @@ These six AI-assisted practice projects are available for technical review. Each
 | --- | --- |
 | [Developer portfolio](https://github.com/PrestonBrindle/developer-portfolio) | Responsive portfolio, project filtering, persistent theme preference |
 | [Responsive web components](https://github.com/PrestonBrindle/responsive-web-components) | Design tokens, density controls, container queries, keyboard-operated tabs |
-| [Project Pipeline](https://github.com/PrestonBrindle/collectibles-dashboard) | Business project management, budget estimates, workload analytics, filtering and CSV export |
+| [Project Pipeline](https://github.com/PrestonBrindle/developer-portfolio/tree/main/demos/project-pipeline) | Business project management, budget estimates, workload analytics, filtering and CSV export |
 | [Editorial Pattern Studio](https://github.com/PrestonBrindle/wordpress-development) | Live content preview and Gutenberg block markup generation |
 | [JavaScript Workbench](https://github.com/PrestonBrindle/javascript-projects) | Persistent task queue, text analysis and deadline-based timer |
 | [Accessible Interface Lab](https://github.com/PrestonBrindle/web-accessibility) | Semantic forms, validation messages, keyboard navigation and native dialog |
 
-The projects are dependency-free browser demos. Automated checks cover selected source structure, logic and mocked interactions; real-browser, assistive-technology and WordPress integration validation remain pending. 
+The projects are dependency-free browser demos. Automated Node checks and Chromium smoke tests are configured through GitHub Actions. The individual demos have passed selected interaction and 320px viewport checks. Broader browser coverage, assistive-technology and WordPress integration validation remain outside the verified scope. 
+
+Explore the [consolidated portfolio and demo portal](https://github.com/PrestonBrindle/developer-portfolio), prepared for single-site static hosting.
 
 ## Technical focus
 
