@@ -1,0 +1,32 @@
+name: Public portfolio health check
+on:
+  push:
+    paths:
+      - '.github/workflows/portfolio-health.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify published portfolio and demos
+        shell: bash
+        run: |
+          set -euo pipefail
+          base='https://prestonbrindle.github.io/developer-portfolio/'
+          check() {
+            local route="$1" marker="$2" body
+            body=$(mktemp)
+            curl --fail --silent --show-error --location --retry 5 --retry-delay 3 --retry-all-errors --max-time 20 "${base}${route}" -o "$body"
+            grep -Fq "$marker" "$body"
+            echo "Verified: ${base}${route}"
+            rm -f "$body"
+          }
+          check '' 'Build. Refine. Ship.'
+          check 'demos/components/index.html' 'Component lab.'
+          check 'demos/project-pipeline/index.html' 'Project pipeline.'
+          check 'demos/editorial-studio/index.html' 'Editorial pattern studio.'
+          check 'demos/javascript-workbench/index.html' 'JavaScript workbench.'
+          check 'demos/accessibility-lab/index.html' 'Access is a feature.'
