@@ -4,7 +4,7 @@
 
 I build responsive websites and digital products, with a focus on practical interfaces, reusable design patterns, usability, quality assurance, and release preparation. My project experience spans WordPress, browser extensions, and iOS applications.
 
-[Portfolio](https://prestonbrindlewebdeveloper.wordpress.com/) · [Résumé](https://prestonbrindlewebdeveloper.wordpress.com/resume/) · [Live WordPress Project](https://theselectivetraveler.com/)
+[Interactive portfolio](https://prestonbrindle.github.io/developer-portfolio/) · [WordPress portfolio](https://prestonbrindlewebdeveloper.wordpress.com/) · [Résumé](https://prestonbrindlewebdeveloper.wordpress.com/resume/) · [Live WordPress Project](https://theselectivetraveler.com/)
 
 ## Selected projects
 
@@ -20,18 +20,18 @@ Project descriptions summarize my portfolio experience. Source code samples and 
 
 These six AI-assisted practice projects are available for technical review. Each includes source code, setup instructions, a repeatable test suite and a manual verification checklist. They are separate from my previously listed product experience and are not client engagements.
 
-| Repository | What to explore |
-| --- | --- |
-| [Developer portfolio](https://github.com/PrestonBrindle/developer-portfolio) | Responsive portfolio, project filtering, persistent theme preference |
-| [Responsive web components](https://github.com/PrestonBrindle/responsive-web-components) | Design tokens, density controls, container queries, keyboard-operated tabs |
-| [Project Pipeline](https://github.com/PrestonBrindle/developer-portfolio/tree/main/demos/project-pipeline) | Business project management, budget estimates, workload analytics, filtering and CSV export |
-| [Editorial Pattern Studio](https://github.com/PrestonBrindle/wordpress-development) | Live content preview and Gutenberg block markup generation |
-| [JavaScript Workbench](https://github.com/PrestonBrindle/javascript-projects) | Persistent task queue, text analysis and deadline-based timer |
-| [Accessible Interface Lab](https://github.com/PrestonBrindle/web-accessibility) | Semantic forms, validation messages, keyboard navigation and native dialog |
+| Repository | Live demo | What to explore |
+| --- | --- | --- |
+| [Developer portfolio](https://github.com/PrestonBrindle/developer-portfolio) | [Open demo](https://prestonbrindle.github.io/developer-portfolio/) | Responsive portfolio, project filtering, persistent theme preference |
+| [Responsive web components](https://github.com/PrestonBrindle/responsive-web-components) | [Open demo](https://prestonbrindle.github.io/developer-portfolio/demos/components/index.html) | Design tokens, density controls, container queries, keyboard-operated tabs |
+| [Project Pipeline](https://github.com/PrestonBrindle/developer-portfolio/tree/main/demos/project-pipeline) | [Open demo](https://prestonbrindle.github.io/developer-portfolio/demos/project-pipeline/index.html) | Business project management, budget estimates, workload analytics, filtering and CSV export |
+| [Editorial Pattern Studio](https://github.com/PrestonBrindle/wordpress-development) | [Open demo](https://prestonbrindle.github.io/developer-portfolio/demos/editorial-studio/index.html) | Live content preview and Gutenberg block markup generation |
+| [JavaScript Workbench](https://github.com/PrestonBrindle/javascript-projects) | [Open demo](https://prestonbrindle.github.io/developer-portfolio/demos/javascript-workbench/index.html) | Persistent task queue, text analysis and deadline-based timer |
+| [Accessible Interface Lab](https://github.com/PrestonBrindle/web-accessibility) | [Open demo](https://prestonbrindle.github.io/developer-portfolio/demos/accessibility-lab/index.html) | Semantic forms, validation messages, keyboard navigation and native dialog |
 
 The projects are dependency-free browser demos. Automated Node checks and Chromium smoke tests are configured through GitHub Actions. The individual demos have passed selected interaction and 320px viewport checks. Broader browser coverage, assistive-technology and WordPress integration validation remain outside the verified scope. 
 
-Explore the [consolidated portfolio and demo portal](https://github.com/PrestonBrindle/developer-portfolio), prepared for single-site static hosting.
+Explore the [live interactive portfolio and demo portal](https://prestonbrindle.github.io/developer-portfolio/). GitHub Pages deployment completed successfully. [Source and browser test results](https://github.com/PrestonBrindle/developer-portfolio/actions).
 
 ## Technical focus
 
